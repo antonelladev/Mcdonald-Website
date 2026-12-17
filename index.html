@@ -1,57 +1,13 @@
-<!DOCTYPE html>
-<html lang="es">
-<head>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Brasa · Cocina rápida andina</title>
-  <meta name="description" content="Brasa: hamburguesas, salteñas y más, hechas al momento." />
-  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml" />
-  <link rel="preconnect" href="https://fonts.googleapis.com" />
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600;9..144,800&family=Outfit:wght@400;500;600&display=swap" rel="stylesheet" />
-  <link rel="stylesheet" href="style.css" />
-</head>
-<body>
-  <header class="topbar">
-    <a class="brand" href="#" aria-label="Brasa, inicio">
-      <img src="assets/favicon.svg" alt="" width="36" height="36" />
-      <span>Brasa</span>
-    </a>
-    <nav class="links" aria-label="Principal">
-      <a href="#">Carta</a>
-      <a href="#">Locales</a>
-      <a href="#">Nosotros</a>
-    </nav>
-    <a class="btn btn-ghost" href="#">Pedir ahora</a>
-  </header>
-
-  <main class="stage">
-    <ol class="menu" id="menu" aria-label="Platos"></ol>
-
-    <section class="plate-wrap" aria-live="polite">
-      <div class="plate" id="plate">
-        <div class="dish" id="dish"></div>
-      </div>
-      <div class="sparks" id="sparks" aria-hidden="true"></div>
-    </section>
-
-    <article class="card" id="card">
-      <p class="tag" id="tag"></p>
-      <h1 id="name"></h1>
-      <p class="desc" id="desc"></p>
-      <div class="buy">
-        <span class="price" id="price"></span>
-        <a class="btn btn-solid" href="#">Agregar</a>
-      </div>
-      <div class="progress"><span id="bar"></span></div>
-    </article>
-  </main>
-
-  <footer class="foot">
-    <span>Usa ← → para cambiar de plato</span>
-    <span>Hecho por antonelladev</span>
-  </footer>
-
-  <script src="app.js"></script>
-</body>
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <link rel="icon" type="image/svg+xml" href="/vite.svg" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>vite-project</title>
+  </head>
+  <body>
+    <div id="root"></div>
+    <script type="module" src="/src/main.jsx"></script>
+  </body>
 </html>

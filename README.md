@@ -1,15 +1,31 @@
-# Brasa · Cocina rápida andina
+# McDonald's Website (réplica de práctica)
 
-Página de inicio para una marca de comida inventada, **Brasa**. Muestra un carrusel de platos (hamburguesa, salteña, papas, limonada y helado) con ilustraciones SVG hechas a mano. El color del fondo cambia según el plato.
+Versión de práctica de la portada de McDonald's, con carrusel de productos y animaciones.
 
-- HTML, CSS y JavaScript puro, sin dependencias ni paso de compilación.
-- Se mueve solo cada 6 segundos; también puedes hacer clic en la lista o usar las flechas ← → del teclado.
-- Se adapta a pantallas de celular.
+## Créditos
 
-## Verlo en tu compu
+- **Código original:** [Sushmita Dasari](https://github.com/Sushmitadasari/mcdonalds_website). Este repositorio conserva su historial de commits tal como ella lo publicó.
+- **Adaptación y publicación:** [Linda Antonella](https://github.com/antonelladev).
 
-Abre `index.html` en el navegador.
+## Aviso
 
-## Sitio en vivo
+Proyecto sin fines comerciales, hecho para practicar. No está afiliado a McDonald's. El logo, los nombres de productos y las imágenes de comida pertenecen a McDonald's.
 
-Publicado con GitHub Pages: https://antonelladev.github.io/Mcdonald-Website/
+---
+
+# React + Vite
+
+This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+
+Currently, two official plugins are available:
+
+- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) (or [oxc](https://oxc.rs) when used in [rolldown-vite](https://vite.dev/guide/rolldown)) for Fast Refresh
+- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+
+## React Compiler
+
+The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+
+## Expanding the ESLint configuration
+
+If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
