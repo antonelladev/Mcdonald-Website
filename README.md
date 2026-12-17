@@ -2,9 +2,12 @@
 
 Versión de práctica de la portada de McDonald's, con carrusel de productos y animaciones.
 
+<img width="1709" height="840" alt="Captura de pantalla 2026-12-17 a las 1 38 20 p  m" src="https://github.com/user-attachments/assets/c4a342e2-4ae9-42a0-bbed-42802b1a66a5" />
+
+
 ## Créditos
 
-- **Código original:** [Sushmita Dasari](https://github.com/Sushmitadasari/mcdonalds_website). Este repositorio conserva su historial de commits tal como ella lo publicó.
+- **Código** [Sushmita Dasari](https://github.com/Sushmitadasari/mcdonalds_website).
 - **Adaptación y publicación:** [Linda Antonella](https://github.com/antonelladev).
 
 ## Aviso
