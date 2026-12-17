@@ -1,3 +1,18 @@
+# McDonald's Website (réplica de práctica)
+
+Versión de práctica de la portada de McDonald's, con carrusel de productos y animaciones.
+
+## Créditos
+
+- **Código original:** [Sushmita Dasari](https://github.com/Sushmitadasari/mcdonalds_website). Este repositorio conserva su historial de commits tal como ella lo publicó.
+- **Adaptación y publicación:** [Linda Antonella](https://github.com/antonelladev).
+
+## Aviso
+
+Proyecto sin fines comerciales, hecho para practicar. No está afiliado a McDonald's. El logo, los nombres de productos y las imágenes de comida pertenecen a McDonald's.
+
+---
+
 # React + Vite
 
 This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
