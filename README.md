@@ -1,4 +1,4 @@
-# McDonald's Website (réplica de práctica)
+# McDonald's Website
 
 Versión de práctica de la portada de McDonald's, con carrusel de productos y animaciones.
 
